@@ -1,0 +1,30 @@
+{
+  "siteNiche": "8171 Web Portal, BISP, Ehsaas Program informational guides for Pakistani users",
+  "allowedClusters": [
+    "8171 web portal check online",
+    "8171 CNIC check",
+    "8171 SMS check",
+    "8171 payment check",
+    "BISP 8171 registration",
+    "BISP dynamic survey",
+    "Ehsaas program 8171",
+    "8171 eligibility check",
+    "8171 portal errors and solutions",
+    "BISP helpline and support"
+  ],
+  "blockedClaims": [
+    "Do not claim to be an official government website",
+    "Do not guarantee payment approval",
+    "Do not collect CNIC numbers or phone numbers",
+    "Do not invent government announcements",
+    "Do not publish unverified payment amounts as confirmed facts"
+  ],
+  "recommendedInternalLinks": [
+    { "anchor": "8171 web portal", "url": "/8171-web-portal/" },
+    { "anchor": "8171 CNIC check", "url": "/8171-cnic-check/" },
+    { "anchor": "8171 SMS check", "url": "/8171-sms-check/" },
+    { "anchor": "BISP registration", "url": "/bisp-8171-registration/" },
+    { "anchor": "8171 payment check", "url": "/8171-payment-check/" },
+    { "anchor": "BISP dynamic survey", "url": "/bisp-dynamic-survey/" }
+  ]
+}
